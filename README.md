@@ -67,7 +67,7 @@
 ### 🎓 MMEC College Enquiry Chatbot
 
 🔗 **Repository:**  
-https://github.com/Nidafazli-Nalband/College-Enquiry-Chatbot
+https://github.com/Nidafazli-Nalband/College_Enquiry_Chatbot
 
 **Highlights:**
 - College-specific chatbot for **MMEC**
